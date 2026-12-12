@@ -162,6 +162,10 @@
 		C169F5AE139C972D00B4491D /* transportmgr.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C169F5AD139C972D00B4491D /* transportmgr.cpp */; };
 		C1C82A1F13A57D6C009071DC /* machttprequest.mm in Sources */ = {isa = PBXBuildFile; fileRef = C1C82A1C13A57D6C009071DC /* machttprequest.mm */; };
 		C1C82A2013A57D6C009071DC /* machttpservice.mm in Sources */ = {isa = PBXBuildFile; fileRef = C1C82A1E13A57D6C009071DC /* machttpservice.mm */; };
+		D77626362E5BA7AE007B5037 /* libSDL2-2.0.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D77626352E5BA7AE007B5037 /* libSDL2-2.0.0.dylib */; };
+		D77626382E5BA7D1007B5037 /* libSDL2_image-2.0.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D77626372E5BA7D1007B5037 /* libSDL2_image-2.0.0.dylib */; };
+		D776263A2E5BA803007B5037 /* libSDL2_mixer-2.0.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D77626392E5BA803007B5037 /* libSDL2_mixer-2.0.0.dylib */; };
+		D776263C2E5BA83E007B5037 /* libSDL2_ttf-2.0.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D776263B2E5BA83E007B5037 /* libSDL2_ttf-2.0.0.dylib */; };
 		D813BF821D6E3102007132EE /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D813BF801D6E30FA007132EE /* SDL2.framework */; };
 		D813BF831D6E3102007132EE /* SDL2.framework in CopyFiles */ = {isa = PBXBuildFile; fileRef = D813BF801D6E30FA007132EE /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		D813BF841D6E3109007132EE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 55BAE1DC139074B40046D160 /* Foundation.framework */; };
@@ -641,6 +645,10 @@
 		C1C82A1C13A57D6C009071DC /* machttprequest.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = machttprequest.mm; sourceTree = "<group>"; };
 		C1C82A1D13A57D6C009071DC /* machttpservice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = machttpservice.h; sourceTree = "<group>"; };
 		C1C82A1E13A57D6C009071DC /* machttpservice.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = machttpservice.mm; sourceTree = "<group>"; };
+		D77626352E5BA7AE007B5037 /* libSDL2-2.0.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libSDL2-2.0.0.dylib"; path = "../../../../../../opt/homebrew/Cellar/sdl2/2.32.8/lib/libSDL2-2.0.0.dylib"; sourceTree = "<group>"; };
+		D77626372E5BA7D1007B5037 /* libSDL2_image-2.0.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libSDL2_image-2.0.0.dylib"; path = "../../../../../../opt/homebrew/Cellar/sdl2_image/2.8.8/lib/libSDL2_image-2.0.0.dylib"; sourceTree = "<group>"; };
+		D77626392E5BA803007B5037 /* libSDL2_mixer-2.0.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libSDL2_mixer-2.0.0.dylib"; path = "../../../../../../opt/homebrew/Cellar/sdl2_mixer/2.8.1_1/lib/libSDL2_mixer-2.0.0.dylib"; sourceTree = "<group>"; };
+		D776263B2E5BA83E007B5037 /* libSDL2_ttf-2.0.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libSDL2_ttf-2.0.0.dylib"; path = "../../../../../../opt/homebrew/Cellar/sdl2_ttf/2.24.0/lib/libSDL2_ttf-2.0.0.dylib"; sourceTree = "<group>"; };
 		D813BF801D6E30FA007132EE /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SDL2.framework; path = SDL2/osx/SDL2.framework; sourceTree = "<group>"; };
 		D813BF851D6E3157007132EE /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		D813BF861D6E3157007132EE /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = AppDelegate.mm; sourceTree = "<group>"; };
@@ -696,6 +704,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D776263C2E5BA83E007B5037 /* libSDL2_ttf-2.0.0.dylib in Frameworks */,
+				D776263A2E5BA803007B5037 /* libSDL2_mixer-2.0.0.dylib in Frameworks */,
+				D77626382E5BA7D1007B5037 /* libSDL2_image-2.0.0.dylib in Frameworks */,
+				D77626362E5BA7AE007B5037 /* libSDL2-2.0.0.dylib in Frameworks */,
 				D813BF841D6E3109007132EE /* Foundation.framework in Frameworks */,
 				55BAE1D8139074B40046D160 /* Cocoa.framework in Frameworks */,
 				D813BF821D6E3102007132EE /* SDL2.framework in Frameworks */,
@@ -893,6 +905,10 @@
 		55BAE1D6139074B40046D160 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				D776263B2E5BA83E007B5037 /* libSDL2_ttf-2.0.0.dylib */,
+				D77626392E5BA803007B5037 /* libSDL2_mixer-2.0.0.dylib */,
+				D77626372E5BA7D1007B5037 /* libSDL2_image-2.0.0.dylib */,
+				D77626352E5BA7AE007B5037 /* libSDL2-2.0.0.dylib */,
 				D813C0791D6E3BBB007132EE /* libSDL2.a */,
 				D813C08E1D6E3C4E007132EE /* AudioToolbox.framework */,
 				D813C08C1D6E3C46007132EE /* AVFoundation.framework */,
@@ -1213,6 +1229,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 			);
 			mainGroup = 55C5AA4913906055003B15C5;
@@ -1617,11 +1634,13 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = YES;
-				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				ARCHS = "$(ARCHS_STANDARD)";
 				COPY_PHASE_STRIP = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/SDL2/osx",
+					/opt/homebrew/include/SDL2,
+					/opt/homebrew/include,
 				);
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_DYNAMIC_NO_PIC = NO;
@@ -1637,11 +1656,22 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)";
+				"HEADER_SEARCH_PATHS[arch=*]" = (
+					"$(PROJECT_DIR)",
+					/opt/homebrew/include,
+					/opt/homebrew/include/SDL2,
+				);
 				INFOPLIST_FILE = "$(SRCROOT)/mac/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks /opt/homebrew/lib";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/SDL2/ios",
+					/opt/homebrew/include/SDL2,
+					/opt/homebrew/include,
+					/opt/homebrew/Cellar/sdl2/2.32.8/lib,
+					/opt/homebrew/Cellar/sdl2_image/2.8.8/lib,
+					/opt/homebrew/Cellar/sdl2_mixer/2.8.1_1/lib,
+					/opt/homebrew/Cellar/sdl2_ttf/2.24.0/lib,
 				);
 				MACOSX_DEPLOYMENT_TARGET = 10.6;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1666,12 +1696,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = YES;
-				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				ARCHS = "$(ARCHS_STANDARD)";
 				COPY_PHASE_STRIP = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/SDL2/osx",
+					/opt/homebrew/include/SDL2,
+					/opt/homebrew/include,
 				);
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
@@ -1688,6 +1720,12 @@
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/SDL2/ios",
+					/opt/homebrew/include/SDL2,
+					/opt/homebrew/include,
+					/opt/homebrew/Cellar/sdl2/2.32.8/lib,
+					/opt/homebrew/Cellar/sdl2_image/2.8.8/lib,
+					/opt/homebrew/Cellar/sdl2_mixer/2.8.1_1/lib,
+					/opt/homebrew/Cellar/sdl2_ttf/2.24.0/lib,
 				);
 				MACOSX_DEPLOYMENT_TARGET = 10.6;
 				ONLY_ACTIVE_ARCH = NO;

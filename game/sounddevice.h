@@ -1,7 +1,7 @@
 #ifndef __SOUNDDEVICE_H__
 #define __SOUNDDEVICE_H__
 
-#include "basictypes.h"
+#include "inc/basictypes.h"
 
 namespace wi {
 

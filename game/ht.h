@@ -682,11 +682,11 @@ struct Palette // pal
     
 } // namespace wi
     
-#include <htplatform.h>
+#include "htplatform.h"
 #include "game/sprite.h"
 #include "soundeffects.h"
 #include "mpshared/packfile.h"
-#include <rip.h>
+#include "inc/rip.h"
 #include "game/res.h"
 
 namespace wi {

@@ -1,7 +1,7 @@
 #ifndef __MIXER_H__
 #define __MIXER_H__
 
-#include "basictypes.h"
+#include "inc/basictypes.h"
 
 namespace wi {
     
